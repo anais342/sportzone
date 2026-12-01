@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SportZone : exercices, entraînements et conseils sportifs pour bouger à son rythme.">
+<title>SportZone — Bouge. Progresse.</title>
+<style>
+:root{--bg:#0b0b0d;--panel:#17171b;--red:#f5323b;--muted:#b9b9be;--line:#303035}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f5f5;font-family:Arial,Helvetica,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding:18px 6%;border-bottom:1px solid var(--line)}
+.brand{font-size:25px;font-weight:900;letter-spacing:-1px}.brand span,.red{color:var(--red)}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav button{background:none;border:0;color:#ddd;font-size:14px;cursor:pointer}
+nav button:hover,nav button.active{color:var(--red)}
+.hero{padding:75px 8%;min-height:370px;background:linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.45)),linear-gradient(135deg,#501216,#171719 65%,#080808)}
+.eyebrow{font-size:11px;letter-spacing:2px;color:#ff555d;font-weight:bold}
+h1{font-size:clamp(42px,8vw,76px);font-weight:950;line-height:.98;letter-spacing:-3px;margin:15px 0}
+.hero p{color:#ccc;max-width:520px;line-height:1.7}
+button.cta{background:var(--red);color:white;border:0;border-radius:5px;padding:13px 20px;font-weight:800;cursor:pointer}
+section.content{padding:38px 6%;max-width:1200px;margin:auto}
+h2{font-size:28px;margin:8px 0 20px}.intro{color:var(--muted);line-height:1.6}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.visual{height:125px;display:grid;place-items:center;font-size:48px;background:linear-gradient(140deg,#4a1116,#202024)}
+.cardbody{padding:17px}.card h3{margin:8px 0}.card p{font-size:13px;color:var(--muted);line-height:1.6}
+.card button{background:none;color:#ff646a;border:0;padding:8px 0 0;font-weight:bold;cursor:pointer}
+.tag{font-size:10px;color:#ff777d;background:#3a171a;padding:5px 8px;border-radius:20px}
+.detail{display:none;background:#242428;padding:12px;border-radius:6px;margin-top:10px;font-size:13px;color:#ddd;line-height:1.6}.detail.open{display:block}
+.tip{background:var(--panel);border-left:3px solid var(--red);padding:16px;border-radius:5px;margin:12px 0;color:#ddd;font-size:14px;line-height:1.7}
+.day{display:flex;justify-content:space-between;gap:12px;padding:15px;border-bottom:1px solid var(--line);font-size:14px}.day span{color:#aaa;text-align:right}
+.panel{display:none}.panel.active{display:block}
+footer{padding:25px 6%;border-top:1px solid var(--line);color:#888;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:650px){header{align-items:flex-start}nav{gap:12px}.cards{grid-template-columns:1fr}.hero{padding:55px 7%}section.content{padding:30px 6%}.day{font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">SPORT<span>ZONE</span><div style="font-size:9px;color:#999;letter-spacing:3px;margin-top:3px">TRAIN • LEARN • PROGRESS</div></div>
+  <nav aria-label="Navigation">
+    <button class="active" data-tab="home">Accueil</button>
+    <button data-tab="training">Entraînements</button>
+    <button data-tab="advice">Conseils</button>
+    <button data-tab="program">Programmes</button>
+  </nav>
+</header>
+<main>
+<section class="panel active" id="home">
+  <div class="hero"><div class="eyebrow">TON ESPACE SPORTIF</div><h1>BOUGE.<br><span class="red">PROGRESSE.</span><br>RÉPÈTE.</h1>
+    <p>Bienvenue chez SportZone. Découvre des exercices, des idées d'entraînement et des conseils pour développer tes habitudes sportives à ton rythme.</p>
+    <button class="cta" data-tab="training">DÉCOUVRIR LES EXERCICES →</button>
+  </div>
+  <section class="content"><div class="eyebrow">EXPLORE SPORTZONE</div><h2>Par où commencer ?</h2>
+    <div class="cards">
+      <article class="card"><div class="visual">🏋️</div><div class="cardbody"><h3>Entraînements</h3><p>Découvre des mouvements et leurs bonnes pratiques.</p><button data-tab="training">Voir les exercices →</button></div></article>
+      <article class="card"><div class="visual">📖</div><div class="cardbody"><h3>Conseils</h3><p>Apprends à t'échauffer, récupérer et progresser.</p><button data-tab="advice">Lire les conseils →</button></div></article>
+      <article class="card"><div class="visual">📅</div><div class="cardbody"><h3>Programmes</h3><p>Des idées de séances variées et équilibrées.</p><button data-tab="program">Voir les programmes →</button></div></article>
+    </div>
+  </section>
+</section>
+<section class="panel" id="training"><section class="content">
+  <div class="eyebrow">BOUGE À TON RYTHME</div><h2>Entraînements & exercices</h2><p class="intro">Quelques mouvements simples pour découvrir différentes façons de bouger.</p>
+  <div class="cards">
+    <article class="card"><div class="visual">🧘</div><div class="cardbody"><span class="tag">Mobilité</span><h3>Étirements doux</h3><p>Mobilise les épaules, les hanches et les jambes sans forcer.</p><button class="more">Voir les détails +</button><div class="detail">Commence doucement, respire naturellement et reste dans une amplitude confortable. Ne cherche jamais à forcer un étirement.</div></div></article>
+    <article class="card"><div class="visual">🦵</div><div class="cardbody"><span class="tag">Jambes</span><h3>Squat au poids du corps</h3><p>Un mouvement fonctionnel pour découvrir le travail des jambes.</p><button class="more">Voir les détails +</button><div class="detail">Pieds confortablement écartés, descends seulement aussi bas que ta mobilité le permet. Garde le mouvement contrôlé.</div></div></article>
+    <article class="card"><div class="visual">💪</div><div class="cardbody"><span class="tag">Haut du corps</span><h3>Pompes adaptées</h3><p>Découvre une variante qui correspond à ton niveau.</p><button class="more">Voir les détails +</button><div class="detail">Tu peux commencer contre un mur ou sur un support stable. Garde le corps aligné et arrête si tu ressens une douleur.</div></div></article>
+  </div>
+  <div class="tip">💡 <b>À retenir :</b> commence par un échauffement adapté, privilégie la technique et prends des pauses. La régularité et le plaisir comptent davantage que la performance.</div>
+</section></section>
+<section class="panel" id="advice"><section class="content">
+  <div class="eyebrow">APPRENDS À BIEN T'ENTRAÎNER</div><h2>Conseils sportifs</h2>
+  <div class="tip">🔥 <b>1. L'échauffement</b><br>Prends quelques minutes pour préparer progressivement ton corps avant une activité sportive.</div>
+  <div class="tip">💧 <b>2. L'hydratation</b><br>Bois régulièrement, notamment lorsque tu fais du sport ou lorsqu'il fait chaud.</div>
+  <div class="tip">😴 <b>3. La récupération</b><br>Le repos fait partie de l'entraînement. Accorde-toi des pauses et un sommeil suffisant.</div>
+  <div class="tip">🥗 <b>4. L'alimentation</b><br>Privilégie une alimentation variée et suffisante pour accompagner tes activités quotidiennes.</div>
+  <div class="tip">🎯 <b>5. La bonne technique</b><br>Apprends les mouvements progressivement, demande conseil à un éducateur sportif et ne force pas en cas de douleur.</div>
+</section></section>
+<section class="panel" id="program"><section class="content">
+  <div class="eyebrow">ORGANISE TES ACTIVITÉS</div><h2>Exemple de semaine sportive</h2><p class="intro">Une proposition souple à adapter à ton emploi du temps, ton énergie et tes envies.</p>
+  <div class="card" style="padding:5px 16px">
+    <div class="day"><b>Lundi</b><span>Activité générale et mobilité</span></div><div class="day"><b>Mardi</b><span>Marche, vélo ou sport collectif</span></div><div class="day"><b>Mercredi</b><span>Repos ou activité légère</span></div><div class="day"><b>Jeudi</b><span>Découverte de mouvements au poids du corps</span></div><div class="day"><b>Vendredi</b><span>Sport au choix</span></div><div class="day"><b>Samedi</b><span>Activité ludique en extérieur</span></div><div class="day"><b>Dimanche</b><span>Repos et récupération</span></div>
+  </div>
+  <p class="intro" style="font-size:12px;margin-top:15px">Ce planning est un exemple, pas une obligation. Adapte les activités à ton âge, ton expérience et tes capacités, avec l'aide d'un adulte ou d'un encadrant si nécessaire.</p>
+</section></section>
+</main>
+<footer><b>SPORT<span class="red">ZONE</span></b><span>Le sport à ton rythme. © 2026</span></footer>
+<script>
+document.querySelectorAll('[data-tab]').forEach(button=>button.addEventListener('click',()=>{
+ const name=button.dataset.tab;
+ document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id===name));
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));
+ window.scrollTo({top:0,behavior:'smooth'});
+}));
+document.querySelectorAll('.more').forEach(button=>button.addEventListener('click',()=>{
+ const detail=button.nextElementSibling;detail.classList.toggle('open');
+ button.textContent=detail.classList.contains('open')?'Fermer −':'Voir les détails +';
+}));
+</script>
+</body></html>
